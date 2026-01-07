@@ -1,0 +1,14 @@
+reports/
+*.tar
+*.log
+# Ignore Docker images and archives
+*.tar
+*.tar.gz
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore system files
+.DS_Store
